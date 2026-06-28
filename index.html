@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو الحلويات الفاخرة وشوكولاتة المعرض | Mia Mia</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js-reveal');</script>
+</head>
+
+<body>
+
+    <!-- جزيئات الخلفية المتحركة (حبات شوكولاتة/مكسرات) -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- إضاءة دافئة متحركة في الخلفية -->
+    <div class="ambient-light"></div>
+
+    <!-- قسم الهيرو -->
+    <header class="hero">
+        <div class="hero-shimmer"></div>
+        <div class="overlay"></div>
+
+        <!-- بخار القهوة المتحرك -->
+        <div class="steam-container">
+            <div class="steam steam-1"></div>
+            <div class="steam steam-2"></div>
+            <div class="steam steam-3"></div>
+        </div>
+
+        <div class="hero-content animate-hero">
+            <h1 class="brand-name">Mia Mia</h1>
+            <div class="gold-divider"></div>
+            <p class="tagline">تذوق الفخامة في كل قطعة</p>
+        </div>
+        <!-- سهم التمرير للأسفل -->
+        <div class="scroll-indicator">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <main class="menu-container">
+
+        <!-- قسم علب وتشكيلات المعرض -->
+        <section class="menu-section reveal-section">
+            <div class="section-header">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-gift section-icon"></i>
+                </div>
+                <h2>علب وتشكيلات المعرض</h2>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-gift item-icon"></i> معرض ٤٠
+                            ق</span><span class="item-line"></span><span class="item-price">315 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-gift item-icon"></i> معرض ٦٠
+                            ق</span><span class="item-line"></span><span class="item-price">370 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-gift item-icon"></i> معرض ٨٠
+                            ق.</span><span class="item-line"></span><span class="item-price">410 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-box item-icon"></i> معرض صاج
+                            صغير</span><span class="item-line"></span><span class="item-price">340 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-box item-icon"></i> معرض صاج
+                            كبير</span><span class="item-line"></span><span class="item-price">500 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-star item-icon"></i> معرض
+                            هالو</span><span class="item-line"></span><span class="item-price">460 ج</span></div>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-calendar-days item-icon"></i>
+                            معرض مواسم</span><span class="item-line"></span><span class="item-price">350 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-award item-icon"></i> معرض
+                            مخصوص</span><span class="item-line"></span><span class="item-price">500 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-masks-theater item-icon"></i>
+                            معرض كرنفال</span><span class="item-line"></span><span class="item-price">630 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-ticket item-icon"></i> معرض
+                            تياترو</span><span class="item-line"></span><span class="item-price">330 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bag-shopping item-icon"></i>
+                            معرض شنطه طبيعى</span><span class="item-line"></span><span class="item-price">460 ج</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- بانر فاصل -->
+        <div class="banner-image reveal-section">
+            <div class="banner-overlay"></div>
+            <h3 class="banner-text">شوكولاتة معرض فاخرة</h3>
+        </div>
+
+        <!-- قسم الشوكولاتة السائبة والنكهات -->
+        <section class="menu-section reveal-section">
+            <div class="section-header">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-cookie-bite section-icon"></i>
+                </div>
+                <h2>الشوكولاتة الفاخرة والنكهات</h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie item-icon"></i> جوفريت
+                            فينا</span><span class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cubes item-icon"></i>
+                            استكس</span><span class="item-line"></span><span class="item-price">310 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie item-icon"></i> فيننا
+                            ساده</span><span class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            ميجا بسكويت</span><span class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-gem item-icon"></i> سبيكه
+                            ساده</span><span class="item-line"></span><span class="item-price">300 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-candy-cane item-icon"></i>
+                            فيينا كرميل</span><span class="item-line"></span><span class="item-price">280 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            ميجا كرسبى</span><span class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-circle item-icon"></i> جوز
+                            هند</span><span class="item-line"></span><span class="item-price">350 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bowl-rice item-icon"></i> بوله
+                            لوز وزبيب</span><span class="item-line"></span><span class="item-price">350 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-stroopwafel item-icon"></i>
+                            سماسم بندق</span><span class="item-line"></span><span class="item-price">350 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-circle-dot item-icon"></i>
+                            لؤلؤه لوز</span><span class="item-line"></span><span class="item-price">350 ج</span></div>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-droplet item-icon"></i> عسل
+                            نحل</span><span class="item-line"></span><span class="item-price">370 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-seedling item-icon"></i> كيانه
+                            فسدق طبيعى</span><span class="item-line"></span><span class="item-price">380 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bread-slice item-icon"></i>
+                            فيينا توست</span><span class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-circle item-icon"></i> بابلى
+                            جوز هند</span><span class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-heart item-icon"></i> هارت
+                            طبيعى</span><span class="item-line"></span><span class="item-price">270 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-circle-half-stroke item-icon"></i> كريمه حشو</span><span
+                            class="item-line"></span><span class="item-price">330 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-circle-half-stroke item-icon"></i> ابيض وبنى لوز</span><span
+                            class="item-line"></span><span class="item-price">330 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-mortar-pestle item-icon"></i>
+                            ميكس مكسرات</span><span class="item-line"></span><span class="item-price">330 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-heart item-icon"></i> هارت
+                            طبيعى بندق</span><span class="item-line"></span><span class="item-price">370 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bolt item-icon"></i> كرانش
+                            طبيعى</span><span class="item-line"></span><span class="item-price">370 ج</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- بانر فاصل: القسم الشرقي -->
+        <div class="banner-image reveal-section"
+            style="background-image: url('https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=2000&auto=format&fit=crop');">
+            <div class="banner-overlay"></div>
+            <h3 class="banner-text">أصالة الطعم الشرقي</h3>
+        </div>
+
+        <!-- القسم الشرقي -->
+        <section class="menu-section reveal-section">
+            <div class="section-header">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-moon section-icon"></i>
+                </div>
+                <h2>القسم الشرقي</h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-star item-icon"></i> كيلو مشكل
+                            شرقى</span><span class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-star item-icon"></i> كيلو مشكل
+                            لوكس</span><span class="item-line"></span><span class="item-price">250 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> بسبوسه ساده</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> بسبوسه بندق</span><span
+                            class="item-line"></span><span class="item-price">300 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافه ساده</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافه كريمه</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافه سيجار</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافة كورنيه</span><span
+                            class="item-line"></span><span class="item-price">250 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافه عثمانلى</span><span
+                            class="item-line"></span><span class="item-price">250 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافه بورمه</span><span
+                            class="item-line"></span><span class="item-price">300 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافه بلوريه</span><span
+                            class="item-line"></span><span class="item-price">350 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافة اسوار</span><span
+                            class="item-line"></span><span class="item-price">300 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            رموش</span><span class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-star item-icon"></i>
+                            حبيبه</span><span class="item-line"></span><span class="item-price">250 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> بسيمه</span><span
+                            class="item-line"></span><span class="item-price">250 ج</span></div>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> مدلعه</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i> بلح
+                            شام</span><span class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i> بلح
+                            شام كريمه</span><span class="item-line"></span><span class="item-price">250 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i> بلح
+                            شام نوتيلا</span><span class="item-line"></span><span class="item-price">250 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            صوابع زينب</span><span class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            زلابيه</span><span class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> جلاش مكسرات</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> جلاش كريمه صنيه</span><span
+                            class="item-line"></span><span class="item-price">230 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> بقلاوه</span><span
+                            class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> بقلاوه مثلثات كريمه</span><span
+                            class="item-line"></span><span class="item-price">290 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            شكلمه</span><span class="item-line"></span><span class="item-price">250 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> روانى كريمه</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> روانى شيكولاته</span><span
+                            class="item-line"></span><span class="item-price">230 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> لينزا</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> عزيزيه</span><span
+                            class="item-line"></span><span class="item-price">200 ج</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- بانر فاصل: القسم الغربي -->
+        <div class="banner-image reveal-section"
+            style="background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=2000&auto=format&fit=crop');">
+            <div class="banner-overlay"></div>
+            <h3 class="banner-text">روائع الحلويات الغربية</h3>
+        </div>
+
+        <!-- القسم الغربي -->
+        <section class="menu-section reveal-section">
+            <div class="section-header">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-cake-candles section-icon"></i>
+                </div>
+                <h2>القسم الغربي</h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            قطعه جاتوه عادى</span><span class="item-line"></span><span class="item-price">20 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            قطعه جاتوه زبد</span><span class="item-line"></span><span class="item-price">25 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            قطعه جاتوه لوكس</span><span class="item-line"></span><span class="item-price">27 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            دسته جاتوه عادى</span><span class="item-line"></span><span class="item-price">240 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            دسته جاتوه زبد</span><span class="item-line"></span><span class="item-price">300 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            دسته جاتوه لوكس</span><span class="item-line"></span><span class="item-price">325 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            اكلير عادى</span><span class="item-line"></span><span class="item-price">20 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            اكلير لوكس</span><span class="item-line"></span><span class="item-price">25 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            اكلير فاكهه</span><span class="item-line"></span><span class="item-price">30 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cookie-bite item-icon"></i>
+                            تشيز كيك</span><span class="item-line"></span><span class="item-price">40 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            كيكه العسل</span><span class="item-line"></span><span class="item-price">40 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            ريد فيلفت</span><span class="item-line"></span><span class="item-price">35 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i
+                                class="fa-solid fa-star-and-crescent item-icon"></i> كنافه مانجو</span><span
+                            class="item-line"></span><span class="item-price">40 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-ice-cream item-icon"></i> هاف
+                            بوله</span><span class="item-line"></span><span class="item-price">40 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            مولتين كيك</span><span class="item-line"></span><span class="item-price">75 ج</span></div>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-utensils item-icon"></i> طاجن
+                        نيوتيلا</span><span class="item-line"></span><span class="item-price">55 ج</span></div>
+
+
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته مقاس ٢٠*٢٠</span><span class="item-line"></span><span class="item-price">300 ج</span>
+                </div>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته مقاس ٢٤</span><span class="item-line"></span><span class="item-price">320 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته مقاس ٢٨</span><span class="item-line"></span><span class="item-price">370 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته نص فاكهه ونص لوتس مقاس ٢٨</span><span class="item-line"></span><span
+                        class="item-price">400 ج</span></div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته نص فاكهه ونص كراميل مقاس ٢٨</span><span class="item-line"></span><span
+                        class="item-price">370 ج</span></div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته اوريو مقاس ٢٨</span><span class="item-line"></span><span class="item-price">370
+                        ج</span></div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته مقاس ٣٠</span><span class="item-line"></span><span class="item-price">395 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته لوكس</span><span class="item-line"></span><span class="item-price">400 ج</span></div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته م ٣٠*٣٠</span><span class="item-line"></span><span class="item-price">530 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته قلب</span><span class="item-line"></span><span class="item-price">530 ج</span></div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته م ٣٠*٤٠</span><span class="item-line"></span><span class="item-price">650 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته م ٤٠*٤٠</span><span class="item-line"></span><span class="item-price">800 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته م ٤٠*٦٠</span><span class="item-line"></span><span class="item-price">1050 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته دورين</span><span class="item-line"></span><span class="item-price">1400 ج</span>
+                </div>
+                <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                        تورته ٣ ادوار</span><span class="item-line"></span><span class="item-price">1600 ج</span>
+                </div>
+            </div>
+            </div>
+            <!-- ملاحظة التورت المربعة -->
+            <div class="section-note">
+                <i class="fa-solid fa-circle-info"></i> الصور المطبوعة على التورت المربعة فقط تزيد 80 جنيه.
+            </div>
+        </section>
+
+        <!-- بانر فاصل: قسم الألبان -->
+        <div class="banner-image reveal-section"
+            style="background-image: url('https://images.unsplash.com/photo-1628088062854-d1870b4553da?q=80&w=2000&auto=format&fit=crop');">
+            <div class="banner-overlay"></div>
+            <h3 class="banner-text">طازج وشهي من منتجات الألبان</h3>
+        </div>
+
+        <!-- قسم الألبان -->
+        <section class="menu-section reveal-section">
+            <div class="section-header">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-cheese section-icon"></i>
+                </div>
+                <h2>قسم الألبان</h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bowl-food item-icon"></i> ام
+                            على ساده</span><span class="item-line"></span><span class="item-price">35 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bowl-food item-icon"></i> ام
+                            على مكسرات</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-utensils item-icon"></i> طاجن
+                            ام على</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-jar item-icon"></i> رز بلبن
+                            صغير</span><span class="item-line"></span><span class="item-price">20ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-jar item-icon"></i> رز بلبن
+                            كبير</span><span class="item-line"></span><span class="item-price">35 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-jar item-icon"></i> رز بلبن
+                            لوتس</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-jar item-icon"></i> رز بلبن
+                            بندق</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-jar item-icon"></i> رز بلبن
+                            بسبوسه</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-jar item-icon"></i> رز بلبن
+                            مكسرات</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-ice-cream item-icon"></i>
+                            قشطوطه لوتس</span><span class="item-line"></span><span class="item-price">60 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-ice-cream item-icon"></i>
+                            قشطوطه اوريو</span><span class="item-line"></span><span class="item-price">60 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-ice-cream item-icon"></i>
+                            قشطوطه بستاشيو</span><span class="item-line"></span><span class="item-price">60 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-ice-cream item-icon"></i>
+                            قشطوطه رز</span><span class="item-line"></span><span class="item-price">60 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-ice-cream item-icon"></i>
+                            قشطوطه سوبر</span><span class="item-line"></span><span class="item-price">60 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bowl-rice item-icon"></i> كشرى
+                            كبير</span><span class="item-line"></span><span class="item-price">60 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-bowl-rice item-icon"></i> كشرى
+                            صغير</span><span class="item-line"></span><span class="item-price">40 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            كريمة دبى فراولة</span><span class="item-line"></span><span class="item-price">120 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            كيكه دبي صغير</span><span class="item-line"></span><span class="item-price">35 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            كيكه دبي كبير</span><span class="item-line"></span><span class="item-price">110 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            ديسباسيتو صغير</span><span class="item-line"></span><span class="item-price">30 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            ديسباسيتو كبير</span><span class="item-line"></span><span class="item-price">75 ج</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            فترول</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            تريفل صغير</span><span class="item-line"></span><span class="item-price">30 ج</span></div>
+                    <div class="menu-item"><span class="item-name"><i class="fa-solid fa-cake-candles item-icon"></i>
+                            تريفل كبير</span><span class="item-line"></span><span class="item-price">45 ج</span></div>
+
+                </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content reveal-section">
+            <h2 class="brand-name footer-brand">Mia Mia</h2>
+            <p>جميع الأسعار تشمل الخدمة والضريبة</p>
+
+            <div class="branches-info">
+                <p><i class="fa-solid fa-location-dot"></i> <strong>الفرع الأول:</strong> الداخلة - موط - ميدان المستشفى
+                    - خلف سنتر</p>
+                <p><i class="fa-solid fa-location-dot"></i> <strong>الفرع الثاني:</strong> الداخلة - موط - طريق القسم -
+                    بجوار فرع أورنج وأمام شركة السعد</p>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/1GbgiKtUZT/?mibextid=wwXIfr" target="_blank"><i
+                        class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/miia_miia99?igsh=NHc5dXd0ODVqajhk" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@mia.mia1999?_r=1&_t=ZS-94vKzbO2o0l" target="_blank"><i
+                        class="fa-brands fa-tiktok"></i></a>
+                <a href="https://wa.me/201116262698" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p class="copyright">© 2026 Mia Mia Patisserie. All rights reserved.</p>
+            <p class="developer-credit">Created with <i class="fa-solid fa-heart"
+                    style="color: var(--gold); font-size: 0.9em;"></i> by <strong>Manar Atef</strong></p>
+        </div>
+    </footer>
+
+    <script>
+        // =============================================
+        // 1. حبات سقوط خفيفة (شوكولاتة / مكسرات)
+        // =============================================
+        try {
+            const particlesContainer = document.getElementById('particles');
+            if (particlesContainer) {
+                const symbols = ['✦', '·', '◦', '✧', '∘'];
+                for (let i = 0; i < 30; i++) {
+                    const p = document.createElement('div');
+                    p.classList.add('particle');
+                    p.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                    p.style.left = Math.random() * 100 + 'vw';
+                    p.style.animationDuration = (Math.random() * 10 + 8) + 's';
+                    p.style.animationDelay = (Math.random() * 15) + 's';
+                    p.style.fontSize = (Math.random() * 14 + 8) + 'px';
+                    p.style.opacity = Math.random() * 0.4 + 0.1;
+                    particlesContainer.appendChild(p);
+                }
+            }
+        } catch (e) { console.error('Particles error:', e); }
+
+        // =============================================
+        // 2. Intersection Observer — ظهور الأقسام
+        // =============================================
+        try {
+            if ('IntersectionObserver' in window) {
+                const revealObserver = new IntersectionObserver((entries) => {
+                    entries.forEach((entry, idx) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            // stagger effect للعناصر بداخله
+                            const items = entry.target.querySelectorAll('.menu-item');
+                            items.forEach((item, i) => {
+                                item.style.transitionDelay = (i * 0.045) + 's';
+                                item.classList.add('item-visible');
+                            });
+                            revealObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+
+                document.querySelectorAll('.reveal-section').forEach(el => revealObserver.observe(el));
+            } else {
+                document.documentElement.classList.remove('js-reveal');
+            }
+        } catch (e) {
+            document.documentElement.classList.remove('js-reveal');
+            console.error('Observer error:', e);
+        }
+
+        // =============================================
+        // 3. Price pulse عند الـ hover
+        // =============================================
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                const price = item.querySelector('.item-price');
+                price.classList.add('price-pulse');
+                setTimeout(() => price.classList.remove('price-pulse'), 600);
+            });
+        });
+    </script>
+</body>
+
+</html>
